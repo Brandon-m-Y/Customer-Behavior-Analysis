@@ -24,11 +24,16 @@ In this project, we will analyze customer behavior data using Python, PostgreSQL
 
   
 - **Data Exploration**: Performed initial exploration to understand the data better
+  
 ![alt text](image-1.png)
 ![alt text](image-2.png)
 
+
 - **Data Cleaning**: Handled missing values and duplicates
+  
 ![alt text](image-3.png)
+
+
 
 ```python
 # import the data analysis libraries
