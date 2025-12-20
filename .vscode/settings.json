@@ -1,0 +1,21 @@
+{
+    "sqltools.connections": [
+        {
+            "database": "master",
+            "dialect": "sql_course",
+            "name": "Localhost",
+            "server": "localhost:5432",
+            "driver": "sql_course"
+        },
+        {
+            "ssh": "Disabled",
+            "previewLimit": 50,
+            "server": "localhost",
+            "port": 5432,
+            "driver": "PostgreSQL",
+            "name": "Customer Behavior",
+            "database": "Customer Behavior",
+            "username": "postgres"
+        }
+    ]
+}
